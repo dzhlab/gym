@@ -1,0 +1,66 @@
+{
+  "source": "ВФХГ",
+  "documents": [],
+  "national_adaptations": {
+    "modifications": [
+      "Адаптация системы оценивания для младших возрастных групп",
+      "Упрощенные требования к элементам сложности для юношеских разрядов"
+    ],
+    "national_specifics": [
+      "Система спортивных разрядов",
+      "Требования для присвоения разрядов"
+    ]
+  },
+  "age_categories": {
+    "Взрослые": {
+      "min_age": 16,
+      "birth_years": [
+        "2009 и старше"
+      ]
+    },
+    "Юниорки": {
+      "age_range": "13-15",
+      "birth_years": [
+        "2010-2012"
+      ]
+    },
+    "Девушки": {
+      "age_range": "11-12",
+      "birth_years": [
+        "2013-2014"
+      ]
+    },
+    "Девочки младшие": {
+      "age_range": "9-10",
+      "birth_years": [
+        "2015-2016"
+      ]
+    }
+  },
+  "rank_requirements": {
+    "МСМК": {
+      "minimum_score": 75.0,
+      "competition_level": "International"
+    },
+    "МС": {
+      "minimum_score": 65.0,
+      "competition_level": "National"
+    },
+    "КМС": {
+      "minimum_score": 55.0,
+      "competition_level": "Regional"
+    },
+    "I разряд": {
+      "minimum_score": 45.0,
+      "competition_level": "Regional"
+    },
+    "II разряд": {
+      "minimum_score": 35.0,
+      "competition_level": "City"
+    },
+    "III разряд": {
+      "minimum_score": 25.0,
+      "competition_level": "City"
+    }
+  }
+}

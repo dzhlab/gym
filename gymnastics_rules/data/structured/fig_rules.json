@@ -1,0 +1,87 @@
+{
+  "source": "FIG",
+  "documents": [],
+  "code_of_points": {
+    "cycle": "2025-2028",
+    "version": "1.0",
+    "sections": {
+      "difficulty": {
+        "body_difficulties": {
+          "A": 0.1,
+          "B": 0.2,
+          "C": 0.3,
+          "D": 0.4,
+          "E": 0.5,
+          "F": 0.6,
+          "G": 0.7,
+          "H": 0.8,
+          "I": 0.9
+        },
+        "max_counted_elements": 9,
+        "body_groups": [
+          "Jumps/Leaps",
+          "Balances",
+          "Rotations",
+          "Flexibilities"
+        ],
+        "apparatus_mastery_groups": [
+          "Throws",
+          "Handling",
+          "Elements under throws"
+        ]
+      },
+      "execution": {
+        "starting_score": 10.0,
+        "deduction_types": {
+          "small": 0.1,
+          "medium": 0.3,
+          "large": 0.5
+        },
+        "fault_categories": [
+          "Technical faults",
+          "Artistic faults"
+        ]
+      },
+      "artistic": {
+        "max_score": 10.0,
+        "components": [
+          "Music and choreography relationship",
+          "Body and apparatus unity",
+          "Expression and mastery of space"
+        ]
+      }
+    },
+    "apparatus": {
+      "hoop": {
+        "diameter": "80-90cm",
+        "weight": "300g minimum"
+      },
+      "ball": {
+        "diameter": "18-20cm",
+        "weight": "400g minimum"
+      },
+      "clubs": {
+        "length": "40-50cm",
+        "weight": "150g minimum each"
+      },
+      "ribbon": {
+        "length": "6m minimum",
+        "width": "4-6cm"
+      },
+      "rope": {
+        "length": "proportional to gymnast height"
+      }
+    },
+    "competition_formats": {
+      "individual": {
+        "qualification": "Top 8 to finals",
+        "finals": "Best 2 apparatus scores"
+      },
+      "group": {
+        "5 gymnasts": "5 hoops, 3 ribbons + 2 balls, etc."
+      }
+    }
+  },
+  "technical_regulations": {},
+  "apparatus_requirements": {}
+}

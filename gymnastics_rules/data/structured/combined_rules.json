@@ -1,0 +1,191 @@
+{
+  "scoring_system": {
+    "international_standards": {
+      "difficulty": {
+        "body_difficulties": {
+          "A": 0.1,
+          "B": 0.2,
+          "C": 0.3,
+          "D": 0.4,
+          "E": 0.5,
+          "F": 0.6,
+          "G": 0.7,
+          "H": 0.8,
+          "I": 0.9
+        },
+        "max_counted_elements": 9,
+        "body_groups": [
+          "Jumps/Leaps",
+          "Balances",
+          "Rotations",
+          "Flexibilities"
+        ],
+        "apparatus_mastery_groups": [
+          "Throws",
+          "Handling",
+          "Elements under throws"
+        ]
+      },
+      "execution": {
+        "starting_score": 10.0,
+        "deduction_types": {
+          "small": 0.1,
+          "medium": 0.3,
+          "large": 0.5
+        },
+        "fault_categories": [
+          "Technical faults",
+          "Artistic faults"
+        ]
+      },
+      "artistic": {
+        "max_score": 10.0,
+        "components": [
+          "Music and choreography relationship",
+          "Body and apparatus unity",
+          "Expression and mastery of space"
+        ]
+      }
+    },
+    "national_adaptations": {
+      "modifications": [
+        "Адаптация системы оценивания для младших возрастных групп",
+        "Упрощенные требования к элементам сложности для юношеских разрядов"
+      ],
+      "national_specifics": [
+        "Система спортивных разрядов",
+        "Требования для присвоения разрядов"
+      ]
+    },
+    "unified_framework": {
+      "difficulty_score": "D-score rules from FIG with VFHG adaptations",
+      "execution_score": "E-score rules from FIG",
+      "artistic_score": "A-score rules from FIG"
+    }
+  },
+  "competition_rules": {
+    "international_competitions": {
+      "format": "FIG standard format",
+      "categories": [
+        "Senior",
+        "Junior"
+      ]
+    },
+    "national_competitions": {
+      "format": "VFHG format with age groups",
+      "categories": {
+        "Взрослые": {
+          "min_age": 16,
+          "birth_years": [
+            "2009 и старше"
+          ]
+        },
+        "Юниорки": {
+          "age_range": "13-15",
+          "birth_years": [
+            "2010-2012"
+          ]
+        },
+        "Девушки": {
+          "age_range": "11-12",
+          "birth_years": [
+            "2013-2014"
+          ]
+        },
+        "Девочки младшие": {
+          "age_range": "9-10",
+          "birth_years": [
+            "2015-2016"
+          ]
+        }
+      }
+    }
+  },
+  "equipment_rules": {
+    "apparatus": {
+      "hoop": {
+        "diameter": "80-90cm",
+        "weight": "300g minimum"
+      },
+      "ball": {
+        "diameter": "18-20cm",
+        "weight": "400g minimum"
+      },
+      "clubs": {
+        "length": "40-50cm",
+        "weight": "150g minimum each"
+      },
+      "ribbon": {
+        "length": "6m minimum",
+        "width": "4-6cm"
+      },
+      "rope": {
+        "length": "proportional to gymnast height"
+      }
+    },
+    "venue_requirements": {
+      "floor_size": "13m x 13m",
+      "safety_zone": "minimum 1m",
+      "lighting": "minimum 1000 lux"
+    }
+  },
+  "athlete_requirements": {
+    "age_requirements": {
+      "Взрослые": {
+        "min_age": 16,
+        "birth_years": [
+          "2009 и старше"
+        ]
+      },
+      "Юниорки": {
+        "age_range": "13-15",
+        "birth_years": [
+          "2010-2012"
+        ]
+      },
+      "Девушки": {
+        "age_range": "11-12",
+        "birth_years": [
+          "2013-2014"
+        ]
+      },
+      "Девочки младшие": {
+        "age_range": "9-10",
+        "birth_years": [
+          "2015-2016"
+        ]
+      }
+    },
+    "qualification_standards": {
+      "МСМК": {
+        "minimum_score": 75.0,
+        "competition_level": "International"
+      },
+      "МС": {
+        "minimum_score": 65.0,
+        "competition_level": "National"
+      },
+      "КМС": {
+        "minimum_score": 55.0,
+        "competition_level": "Regional"
+      },
+      "I разряд": {
+        "minimum_score": 45.0,
+        "competition_level": "Regional"
+      },
+      "II разряд": {
+        "minimum_score": 35.0,
+        "competition_level": "City"
+      },
+      "III разряд": {
+        "minimum_score": 25.0,
+        "competition_level": "City"
+      }
+    },
+    "eligibility": {
+      "license": "Required national license",
+      "medical": "Medical certificate required",
+      "insurance": "Sports insurance required"
+    }
+  }
+}
