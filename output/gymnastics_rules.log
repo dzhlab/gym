@@ -1,0 +1,46 @@
+2025-11-26 08:42:49,809 - gymnastics_rules - INFO - ================================================================================
+2025-11-26 08:42:49,810 - gymnastics_rules - INFO - МОДУЛЬ СБОРА ПРАВИЛ ХУДОЖЕСТВЕННОЙ ГИМНАСТИКИ 2025-2028
+2025-11-26 08:42:49,810 - gymnastics_rules - INFO - ================================================================================
+2025-11-26 08:42:49,810 - gymnastics_rules - INFO - 
+================================================================================
+2025-11-26 08:42:49,810 - gymnastics_rules - INFO - ЭТАП 1: СБОР И СТРУКТУРИРОВАНИЕ ДАННЫХ
+2025-11-26 08:42:49,811 - gymnastics_rules - INFO - ================================================================================
+
+2025-11-26 08:42:49,811 - gymnastics_rules.collectors.rules_collector - INFO - Начало сбора правил художественной гимнастики 2025-2028
+2025-11-26 08:42:49,811 - gymnastics_rules.collectors.rules_collector - INFO - Сбор правил FIG...
+2025-11-26 08:42:51,783 - gymnastics_rules.collectors.rules_collector - INFO - Найдено 0 документов FIG
+2025-11-26 08:42:51,783 - gymnastics_rules.collectors.rules_collector - INFO - Сбор правил ВФХГ...
+2025-11-26 08:42:52,068 - gymnastics_rules.parsers.base_parser.WebParser - ERROR - Ошибка при загрузке https://www.vfrsportgym.ru/dokumenty: 503 Server Error: Service Unavailable for url: https://www.vfrsportgym.ru/dokumenty
+2025-11-26 08:42:52,068 - gymnastics_rules.collectors.rules_collector - INFO - Найдено 0 документов ВФХГ
+2025-11-26 08:42:52,068 - gymnastics_rules.collectors.rules_collector - INFO - Объединение и нормализация данных...
+2025-11-26 08:42:52,069 - gymnastics_rules.collectors.rules_collector - INFO - Сохранение собранных данных...
+2025-11-26 08:42:52,070 - gymnastics_rules.collectors.rules_collector - INFO - Данные сохранены в /home/user/gym/gymnastics_rules/data/structured/collected_rules_2025_2028.json
+2025-11-26 08:42:52,071 - gymnastics_rules.collectors.rules_collector - INFO - Сбор правил завершён
+2025-11-26 08:42:52,071 - gymnastics_rules - INFO - 
+✓ Сбор данных завершён успешно
+2025-11-26 08:42:52,072 - gymnastics_rules - INFO - ✓ Данные сохранены в: /home/user/gym/gymnastics_rules/data/structured
+2025-11-26 08:42:52,072 - gymnastics_rules - INFO - 
+================================================================================
+2025-11-26 08:42:52,072 - gymnastics_rules - INFO - ЭТАП 2: ГЕНЕРАЦИЯ ТЕХНИЧЕСКОГО ЗАДАНИЯ
+2025-11-26 08:42:52,072 - gymnastics_rules - INFO - ================================================================================
+
+2025-11-26 08:42:52,073 - gymnastics_rules - INFO - 
+✓ Техническое задание сгенерировано
+2025-11-26 08:42:52,073 - gymnastics_rules - INFO - ✓ Размер документа: 15172 символов
+2025-11-26 08:42:52,073 - gymnastics_rules - INFO - ✓ Отчет о сборе данных создан
+2025-11-26 08:42:52,073 - gymnastics_rules - INFO - 
+================================================================================
+2025-11-26 08:42:52,073 - gymnastics_rules - INFO - ЗАВЕРШЕНИЕ РАБОТЫ
+2025-11-26 08:42:52,074 - gymnastics_rules - INFO - ================================================================================
+2025-11-26 08:42:52,074 - gymnastics_rules - INFO - 
+Все файлы сохранены в директории: /home/user/gym/output
+2025-11-26 08:42:52,074 - gymnastics_rules - INFO - 
+Содержимое директории:
+2025-11-26 08:42:52,074 - gymnastics_rules - INFO -   - collection_report.md (1,353 bytes)
+2025-11-26 08:42:52,075 - gymnastics_rules - INFO -   - gymnastics_rules.log (3,943 bytes)
+2025-11-26 08:42:52,075 - gymnastics_rules - INFO -   - technical_specification.md (24,310 bytes)
+2025-11-26 08:42:52,075 - gymnastics_rules - INFO - 
+================================================================================
+2025-11-26 08:42:52,075 - gymnastics_rules - INFO - ✓ РАБОТА ЗАВЕРШЕНА УСПЕШНО
+2025-11-26 08:42:52,076 - gymnastics_rules - INFO - ================================================================================
+
