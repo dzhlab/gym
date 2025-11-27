@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управление соревнованиями - Художественная гимнастика</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏆 Система управления соревнованиями</h1>
+            <p class="subtitle">Художественная гимнастика | Цикл 2025-2028</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="/" class="active">Главная</a></li>
+                <li><a href="/competition/new">Новое соревнование</a></li>
+                <li><a href="/athletes">Спортсменки</a></li>
+                <li><a href="/judges">Судьи</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Добро пожаловать в систему управления соревнованиями</h2>
+            <p>Полнофункциональная система для организации и проведения соревнований по художественной гимнастике</p>
+            <div class="actions">
+                <a href="/competition/new" class="btn btn-primary">Создать соревнование</a>
+                <a href="/demo" class="btn btn-secondary">Демо данные</a>
+            </div>
+        </section>
+
+        <section class="competitions">
+            <h2>Текущие соревнования</h2>
+            {% if competitions %}
+                <div class="competition-grid">
+                    {% for competition in competitions %}
+                    <div class="competition-card">
+                        <h3>{{ competition.name }}</h3>
+                        <div class="competition-info">
+                            <p><strong>Уровень:</strong> {{ competition.level }}</p>
+                            <p><strong>Дата:</strong> {{ competition.start_date.strftime('%d.%m.%Y') }}</p>
+                            <p><strong>Место:</strong> {{ competition.location }}</p>
+                            <p><strong>Статус:</strong> <span class="status status-{{ competition.status }}">{{ competition.status }}</span></p>
+                        </div>
+                        <div class="actions">
+                            <a href="/competition/{{ competition.id }}" class="btn btn-sm">Открыть</a>
+                            <a href="/competition/{{ competition.id }}/results" class="btn btn-sm btn-secondary">Результаты</a>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <div class="empty-state">
+                    <p>Нет активных соревнований</p>
+                    <a href="/competition/new" class="btn btn-primary">Создать первое соревнование</a>
+                </div>
+            {% endif %}
+        </section>
+
+        <section class="features">
+            <h2>Возможности системы</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>📋 Управление соревнованиями</h3>
+                    <p>Создание, настройка и управление соревнованиями различного уровня</p>
+                </div>
+                <div class="feature">
+                    <h3>👤 Регистрация участников</h3>
+                    <p>Быстрая регистрация спортсменок с проверкой требований</p>
+                </div>
+                <div class="feature">
+                    <h3>⚖️ Судейство</h3>
+                    <p>Автоматизированная система ввода и расчета оценок D, E, A</p>
+                </div>
+                <div class="feature">
+                    <h3>📊 Результаты в реальном времени</h3>
+                    <p>Live обновления результатов и рейтингов</p>
+                </div>
+                <div class="feature">
+                    <h3>📑 Протоколы</h3>
+                    <p>Автоматическое формирование протоколов соревнований</p>
+                </div>
+                <div class="feature">
+                    <h3>📈 Аналитика</h3>
+                    <p>Статистика и аналитика выступлений</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Система управления соревнованиями по художественной гимнастике</p>
+            <p>Основано на правилах FIG & ВФХГ 2025-2028</p>
+        </div>
+    </footer>
+</body>
+</html>
