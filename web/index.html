@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила художественной гимнастики 2025-2028</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Правила художественной гимнастики</h1>
+            <p class="subtitle">Цикл 2025-2028 | FIG & ВФХГ</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#fig">FIG</a></li>
+                <li><a href="#vfhg">ВФХГ</a></li>
+                <li><a href="#scoring">Оценивание</a></li>
+                <li><a href="#api">API</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="home" class="section">
+            <h2>Добро пожаловать</h2>
+            <p>Этот веб-интерфейс предоставляет доступ к структурированным данным о правилах художественной гимнастики на олимпийский цикл 2025-2028.</p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>FIG (Международная федерация)</h3>
+                    <p>Кодекс баллов, технические регламенты, правила международных турниров</p>
+                    <button onclick="loadFIGRules()">Просмотреть</button>
+                </div>
+
+                <div class="card">
+                    <h3>ВФХГ (Российская федерация)</h3>
+                    <p>Национальные адаптации, возрастные категории, спортивные разряды</p>
+                    <button onclick="loadVFHGRules()">Просмотреть</button>
+                </div>
+
+                <div class="card">
+                    <h3>Система оценивания</h3>
+                    <p>D-оценка, E-оценка, A-оценка, итоговый расчет</p>
+                    <button onclick="loadScoringSystem()">Просмотреть</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="content" class="section hidden">
+            <h2 id="content-title">Содержимое</h2>
+            <div id="content-body">
+                <p>Загрузка...</p>
+            </div>
+        </section>
+
+        <section id="api-section" class="section">
+            <h2>API Эндпоинты</h2>
+            <div class="api-docs">
+                <h3>Доступные эндпоинты:</h3>
+                <ul>
+                    <li><code>GET /api/rules</code> - Получить все правила</li>
+                    <li><code>GET /api/rules/fig</code> - Правила FIG</li>
+                    <li><code>GET /api/rules/vfhg</code> - Правила ВФХГ</li>
+                    <li><code>GET /api/rules/combined/scoring</code> - Система оценивания</li>
+                    <li><code>GET /api/schemas</code> - Схемы данных</li>
+                    <li><code>GET /api/export/json/full</code> - Экспорт в JSON</li>
+                </ul>
+                <p><a href="/api/docs" target="_blank">Полная документация API →</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Модуль сбора правил художественной гимнастики</p>
+            <p>Версия 1.0.0 | Цикл 2025-2028</p>
+        </div>
+    </footer>
+
+    <script src="static/js/app.js"></script>
+</body>
+</html>
